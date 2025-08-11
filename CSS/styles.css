@@ -1,5 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+    --color-primary: hsl(0, 0%, 100%);
+    --color-secondary: #000;
+    --color-btn: rgb(229,183,95);
+    --color-btn2: #f0a500;
+    --color-brown: hsl(0, 99%, 41%);
+    --color-li-brown: hsl(0, 69%, 41%);
+}
 *,*::before,*::after {
     box-sizing: border-box;
     padding: 0;
@@ -7,7 +15,7 @@
 }
 body {
     font-family: "Roboto", sans-serif;
-    background: #000;
+    background: var(--color-secondary);
     color: #fff;
 }
 
@@ -41,16 +49,18 @@ nav a {
     text-decoration: none;
     margin-left: 20px;
     transition: color 0.3s;
+    font-weight: 700;
+    font-size: 1.2rem;
 }
 
 nav a:hover {
-    color: #f0a500;
+    color: var(--color-brown);
 }
 
 section {
     position: relative;
     width: 100%;
-    height: 100vh;
+    height: 70vh;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center center;
@@ -62,7 +72,7 @@ section {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,0.6);
+    background: rgba(0,0,0,0.4);
     z-index: 3;
 }
 .section-a .inner {
@@ -87,12 +97,17 @@ section {
 }
 .section-a .btn {
     z-index: 5;
-    background-color: #fff;
-    color: #000;
+    background: var(--color-brown);
+    color: var(--color-primary);
     padding: 12px 24px;
     border: none;
     border-radius: 5px;
     font-size: 16px;
     font-weight: 500;
     margin: 10px 0;
+    transition: 0.2s ease-in-out;
+}
+.section-a .btn:hover {
+    color: var(--color-primary);
+    background-color: var(--color-li-brown);
 }
